@@ -1,0 +1,3293 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KERBSIDE — Ride la Ville</title>
+  <meta name="description" content="KERBSIDE Drop 01 & Campagne 02. Streetwear pensé pour la ville." />
+  <meta property="og:title" content="KERBSIDE — Ride la Ville" />
+  <meta property="og:description" content="KERBSIDE Drop 01 & Campagne 02. Streetwear pensé pour la ville." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/archivoblack/v23/HTxqL289NzCGg4MzN6KJ7eW6CYyF_g.woff2" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLydOxI.woff2" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/bodonimoda/v28/aFTS7PxzY382XsXX63LUYJSPeKrcWw.woff2" />
+  <script>
+    (function () {
+      document.documentElement.classList.add('intro');
+      var cw = document.documentElement.clientWidth || window.innerWidth;
+      document.documentElement.style.setProperty('--cw', cw + 'px');
+    })();
+  </script>
+  <style>
+    @font-face {
+      font-family: "Archivo Black";
+      font-style: normal;
+      font-weight: 400;
+      font-display: block;
+      src: url("https://fonts.gstatic.com/s/archivoblack/v23/HTxqL289NzCGg4MzN6KJ7eW6CYyF_g.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "Archivo";
+      font-style: normal;
+      font-weight: 100 900;
+      font-display: block;
+      src: url("https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLydOxI.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "Bodoni Moda";
+      font-style: italic;
+      font-weight: 400 900;
+      font-display: block;
+      src: url("https://fonts.gstatic.com/s/bodonimoda/v28/aFTS7PxzY382XsXX63LUYJSPeKrcWw.woff2") format("woff2");
+    }
+
+    :root {
+      --img-hero:   url("https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261220_163946_0118aff2-07c8-4a38-999d-25cb84960565.png&w=1400&q=85");
+      --img-models: url("https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261220_164116_23d4b3d2-24a1-4514-9b83-ee5e2d3f4a3f.png&w=1360&q=85");
+      --img-drop:   url("https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261220_164006_4668780e-ba2a-48e9-b764-8c2886304528.png&w=1800&q=85");
+      --img-poster: url("https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261220_164011_9db6029e-1f82-44e5-8953-847f05e8b136.png&w=1200&q=85");
+
+      --bg: #ECEAE7;
+      --card: #C2BDB7;
+      --sheet: #BFBAB6;
+      --ink: #151919;
+      --mid: #565957;
+      --accent: #4F7FAE;
+      --line: #3A3F3F;
+      --pill-border: #A9A7A3;
+      --poster-frame: #2A2D2D;
+      --poster-close: #F4F3F1;
+      --poster-word: #EFEDEA;
+
+      --cw: 1440px;
+      --n: clamp(0.78px, calc(var(--cw) / 1440), 1.25px);
+      --s: min(calc(var(--cw) / 390), 1.6px, calc(max(100vh, 560px) / 600));
+      --u: min(calc(var(--cw) / 1440), calc(100vh / 900));
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background: var(--bg);
+      color: var(--ink);
+      overflow-x: clip;
+    }
+
+    body {
+      font-family: "Archivo", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: geometricPrecision;
+      overflow-x: clip;
+    }
+
+    button, a {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: 0;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    button:focus-visible, a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .bk {
+      font-family: "Archivo Black", "Archivo", sans-serif;
+      font-weight: 400;
+      text-transform: uppercase;
+    }
+
+    .it {
+      font-family: "Bodoni Moda", Georgia, serif;
+      font-style: italic;
+      font-weight: 600;
+      font-optical-sizing: auto;
+      text-transform: uppercase;
+    }
+
+    .sq {
+      display: inline-block;
+      background: var(--accent);
+      flex: 0 0 auto;
+    }
+
+    /* Intro overlay */
+    .ov {
+      position: fixed;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: #0D0D0D;
+      overflow: hidden;
+      pointer-events: all;
+      will-change: transform;
+    }
+    .ov-t {
+      top: 0;
+      height: calc(50% + 1px);
+    }
+    .ov-b {
+      bottom: 0;
+      height: 50%;
+    }
+    .ov-star {
+      position: absolute;
+      left: 50%;
+      width: 26px;
+      height: 26px;
+      margin-left: -13px;
+      color: #7A7C7B;
+    }
+    .ov-t .ov-star {
+      bottom: -12px;
+    }
+    .ov-b .ov-star {
+      top: -13px;
+    }
+    html.done .ov {
+      display: none;
+    }
+    html.intro:not(.done) .hero h1 .sc {
+      transform: scaleY(0);
+    }
+    html.intro:not(.done) .hero h1 .dot {
+      opacity: 0;
+      transform: scale(0.4);
+    }
+
+    /* Hover wipe */
+    .wipe-btn {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .btn-line .fill {
+      isolation: isolate;
+    }
+    .wipe-btn::before,
+    .btn-line .fill::before,
+    .pill::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(45deg, var(--accent) 50%, transparent 50.5%);
+      background-size: 260% 260%;
+      background-position: 100% 0;
+      transition: background-position 0.13s ease-out;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .wipe-btn:hover::before,
+    .btn-line:hover .fill::before,
+    .pill:hover::before {
+      background-position: 0 100%;
+      transition: background-position 0.05s linear;
+    }
+    .wipe-btn > *,
+    .btn-line .fill > *,
+    .pill > span {
+      position: relative;
+      z-index: 2;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .btn-line:hover .fill {
+      color: #FFFFFF;
+    }
+    .pill:hover {
+      color: #FFFFFF;
+      border-color: var(--accent);
+    }
+
+    /* Solid & outlined buttons base */
+    .btn-solid {
+      background: var(--ink);
+      color: var(--bg);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 11px), calc(100% - 11px) 100%, 0 100%);
+    }
+    .btn-light {
+      background: var(--bg);
+      color: var(--ink);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 11px), calc(100% - 11px) 100%, 0 100%);
+    }
+    .btn-light:hover {
+      color: #FFFFFF;
+    }
+    .btn-line {
+      position: relative;
+      display: inline-flex;
+      background: var(--ink);
+      color: var(--ink);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 11px), calc(100% - 11px) 100%, 0 100%);
+    }
+    .btn-line .fill {
+      position: absolute;
+      inset: 1.5px;
+      background: var(--bg);
+      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10.3px), calc(100% - 10.3px) 100%, 0 100%);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      overflow: hidden;
+      transition: color 0.05s linear;
+    }
+
+    /* Nav (fixed & solid in both layouts) */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      background: var(--bg);
+      height: 56px;
+      padding: 0 calc(20 * var(--s));
+      display: flex;
+      align-items: center;
+      transition: box-shadow 0.3s ease;
+    }
+    .nav.sc {
+      box-shadow: 0 1px 0 rgba(21, 25, 25, 0.12);
+    }
+    .nav-logo {
+      font-size: max(17px, calc(31 * var(--n)));
+      letter-spacing: -0.01em;
+      line-height: 1;
+      padding: 5px 0;
+      white-space: nowrap;
+      min-height: 24px;
+      display: inline-flex;
+      align-items: center;
+    }
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: calc(42 * var(--n));
+      font-weight: 700;
+      font-size: max(11px, calc(15 * var(--n)));
+      text-transform: uppercase;
+      letter-spacing: 0.005em;
+      white-space: nowrap;
+    }
+    .nav-links a {
+      padding: 5px 0;
+      min-height: 24px;
+      display: inline-flex;
+      align-items: center;
+      transition: color 0.15s ease;
+    }
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+    .nav-right {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: max(14px, calc(34 * var(--n)));
+    }
+    .nav-icon-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: max(4px, calc(6 * var(--n)));
+      min-width: 24px;
+      min-height: 24px;
+      padding: 2px;
+      white-space: nowrap;
+      transition: color 0.15s ease;
+    }
+    .nav-icon-btn:hover {
+      color: var(--accent);
+    }
+    .nav-icon-btn svg {
+      width: max(20px, calc(26 * var(--n)));
+      height: max(20px, calc(26 * var(--n)));
+      display: block;
+    }
+    .bag-count {
+      font-weight: 700;
+      font-size: max(12px, calc(15 * var(--n)));
+      letter-spacing: 0.18em;
+      line-height: 1;
+    }
+
+    /* Garment thumbnails (runway panel) */
+    .th {
+      --tw: max(54px, calc(58 * var(--s)));
+      width: var(--tw);
+      height: var(--tw);
+      flex: 0 0 var(--tw);
+      background-color: var(--sheet);
+      background-image: var(--img-drop);
+      background-repeat: no-repeat;
+    }
+    .g-jeans {
+      background-size: calc(var(--tw) * 2336 / 790) auto;
+      background-position: calc(var(--tw) * -193 / 790) calc(var(--tw) * -5 / 790);
+    }
+    .g-tee {
+      background-size: calc(var(--tw) * 2336 / 820) auto;
+      background-position: calc(var(--tw) * -1354 / 820) 0;
+    }
+    .g-zip {
+      background-size: calc(var(--tw) * 2336 / 720) auto;
+      background-position: calc(var(--tw) * -247 / 720) calc(var(--tw) * -893 / 720);
+    }
+    .g-jacket {
+      background-size: calc(var(--tw) * 2336 / 760) auto;
+      background-position: calc(var(--tw) * -1369 / 760) calc(var(--tw) * -870 / 760);
+    }
+
+    /* =====================================================================
+       STACKED LAYOUT (default: phones, portrait tablets, short screens)
+       ===================================================================== */
+    section {
+      position: relative;
+      width: 100%;
+    }
+    .frame {
+      position: relative;
+      width: 100%;
+    }
+
+    /* Hero stacked */
+    .hero {
+      background: var(--bg);
+      min-height: max(100svh, 560px);
+    }
+    .hero .frame {
+      min-height: max(100svh, 560px);
+      padding: calc(86 * var(--s)) calc(20 * var(--s)) calc(30 * var(--s));
+      background: var(--bg);
+      isolation: isolate;
+      overflow: hidden;
+      --hlb: calc(30 * var(--s));
+    }
+    .hero-ui {
+      position: relative;
+      z-index: 4;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .hero-lbl {
+      display: flex;
+      align-items: center;
+      gap: calc(10 * var(--s));
+      font-weight: 700;
+      font-size: max(11px, calc(13.5 * var(--s)));
+      text-transform: uppercase;
+      letter-spacing: 0.01em;
+      margin-bottom: calc(10 * var(--s));
+    }
+    .hero-star {
+      width: max(22px, calc(26 * var(--s)));
+      height: max(22px, calc(26 * var(--s)));
+      margin-left: -1px;
+      color: var(--accent);
+      flex: 0 0 auto;
+    }
+    .hero-btn {
+      width: max(214px, calc(230 * var(--s)));
+      height: max(44px, calc(48 * var(--s)));
+      font-size: max(11.5px, calc(12.2 * var(--s)));
+      gap: 8px;
+    }
+    .hero-btn.btn-solid {
+      padding: 0 calc(16 * var(--s));
+      margin-top: calc(10 * var(--s));
+    }
+    .hero-btn.btn-line {
+      margin-top: calc(12 * var(--s));
+    }
+    .hero-btn.btn-line .fill {
+      padding: 0 calc(16.5 * var(--s));
+    }
+    .hero-btn svg {
+      width: max(18px, calc(20 * var(--s)));
+      height: max(14px, calc(16 * var(--s)));
+      flex: 0 0 auto;
+    }
+    .skater {
+      position: absolute;
+      z-index: 2;
+      height: min(calc(max(100svh, 560px) - 250 * var(--s) - var(--hlb) - 100 * var(--s)), 140vw);
+      aspect-ratio: 1792 / 2240;
+      left: 56%;
+      transform: translateX(-50%);
+      bottom: calc(var(--hlb) + 100 * var(--s));
+      background: var(--img-hero) center / contain no-repeat;
+      pointer-events: none;
+    }
+    .hero h1 {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      pointer-events: none;
+      color: #FFFFFF;
+      mix-blend-mode: difference;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      padding-bottom: var(--hlb);
+      text-align: center;
+      will-change: transform;
+    }
+    .hero h1 .ln {
+      display: block;
+      white-space: nowrap;
+      will-change: transform;
+    }
+    .hero h1 .sc {
+      display: inline-block;
+      transform-origin: 50% 20%;
+    }
+    .hero h1 .l1 {
+      font-size: calc(63 * var(--s));
+      letter-spacing: -0.056em;
+      line-height: 0.9;
+    }
+    .hero h1 .l2 {
+      font-size: calc(112 * var(--s));
+      letter-spacing: -0.06em;
+      line-height: 0.86;
+    }
+    .hero h1 .dot {
+      display: inline-block;
+    }
+
+    /* Runway stacked */
+    .runway {
+      background: var(--bg);
+    }
+    .runway .frame {
+      padding: calc(80 * var(--s)) calc(20 * var(--s)) calc(40 * var(--s));
+      overflow: hidden;
+    }
+    .runway-title {
+      font-size: calc(34 * var(--s));
+      line-height: 1;
+      letter-spacing: -0.015em;
+    }
+    .ring {
+      position: relative;
+      height: calc(360 * var(--s));
+      margin-top: calc(18 * var(--s));
+      cursor: grab;
+      touch-action: pan-y;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    .ring.dragging {
+      cursor: grabbing;
+    }
+    .model {
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      width: calc(146 * var(--s));
+      height: calc(361 * var(--s));
+      margin-left: calc(-73 * var(--s));
+      transform-origin: 50% 100%;
+      background-image: var(--img-models);
+      background-size: 357.895% 217.872%;
+      background-repeat: no-repeat;
+      will-change: transform, opacity;
+      pointer-events: none;
+    }
+    .model[data-i="0"] { background-position: 15.306% 2.256%; }
+    .model[data-i="1"] { background-position: 83.878% 2.256%; }
+    .model[data-i="2"] { background-position: 15.408% 93.863%; }
+
+    .tag {
+      position: absolute;
+      z-index: 4;
+      display: flex;
+      align-items: center;
+      pointer-events: none;
+      transition: opacity 0.15s ease;
+    }
+    .ring.tags-off .tag {
+      opacity: 0;
+      transition: opacity 0.04s linear;
+    }
+    .tag-line {
+      width: calc(22 * var(--s));
+      height: 1px;
+      background: var(--ink);
+      flex: 0 0 auto;
+    }
+    .tag-chip {
+      background: #FFFFFF;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 11px;
+      line-height: 1;
+      text-transform: uppercase;
+      padding: 6px 8px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+      white-space: nowrap;
+    }
+    .tag-1 {
+      left: calc(50% + 22 * var(--s));
+      top: calc(128 * var(--s));
+    }
+    .tag-2 {
+      right: calc(50% + 22 * var(--s));
+      top: calc(262 * var(--s));
+      flex-direction: row-reverse;
+    }
+
+    .ctrl {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: calc(24 * var(--s));
+      flex-wrap: wrap;
+      row-gap: 12px;
+    }
+    .ctrl-arrow {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1.6px solid var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink);
+      flex: 0 0 auto;
+      transition: background-color 0.12s ease, color 0.12s ease, border-color 0.12s ease;
+    }
+    .ctrl-arrow:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+    .ctrl-arrow svg {
+      width: 22px;
+      height: 22px;
+    }
+    .pager {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 18px;
+    }
+    .pg-btn {
+      position: relative;
+      width: 28px;
+      height: 36px;
+      font-weight: 700;
+      font-size: max(12px, calc(16 * var(--s)));
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .pg-btn.on {
+      color: var(--accent);
+    }
+    .pg-btn.on::after {
+      content: "";
+      position: absolute;
+      left: 3px;
+      right: 3px;
+      bottom: 2px;
+      height: 3px;
+      background: var(--accent);
+    }
+    .play-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: max(12px, calc(16 * var(--s)));
+      text-transform: uppercase;
+      color: var(--mid);
+      margin-left: 20px;
+      min-height: 28px;
+      padding: 4px 2px;
+      transition: color 0.15s ease;
+    }
+    .play-btn[aria-pressed="true"] {
+      color: var(--ink);
+    }
+    .play-btn svg {
+      width: 14px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .panel {
+      margin-top: calc(28 * var(--s));
+      width: 100%;
+    }
+    .swap {
+      transition: opacity 0.15s ease;
+    }
+    .panel.panel-off .swap {
+      opacity: 0;
+      transition: opacity 0.04s linear;
+    }
+    .panel-lbl {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: max(11px, calc(13 * var(--s)));
+      text-transform: uppercase;
+      color: var(--mid);
+      letter-spacing: 0.01em;
+    }
+    .panel-lbl .sq {
+      width: 10px;
+      height: 10px;
+    }
+    .panel-name {
+      font-weight: 800;
+      font-size: max(22px, calc(26 * var(--s)));
+      line-height: 1.05;
+      text-transform: uppercase;
+      margin-top: 9px;
+      letter-spacing: -0.01em;
+    }
+    .panel-meta {
+      font-size: max(12px, calc(13.5 * var(--s)));
+      line-height: 1.42;
+      color: var(--mid);
+      margin-top: 6px;
+    }
+    .prod-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-top: 22px;
+    }
+    .prod-info {
+      min-width: 0;
+    }
+    .prod-name {
+      font-weight: 800;
+      font-size: max(13px, calc(15.5 * var(--s)));
+      text-transform: uppercase;
+      line-height: 1.15;
+    }
+    .prod-sub {
+      font-weight: 700;
+      font-size: max(11px, calc(12.5 * var(--s)));
+      text-transform: uppercase;
+      color: var(--mid);
+      margin-top: 4px;
+    }
+    .size-lbl {
+      font-weight: 800;
+      font-size: max(11px, calc(12.5 * var(--s)));
+      text-transform: uppercase;
+      margin-top: 14px;
+      margin-bottom: 8px;
+      letter-spacing: 0.01em;
+    }
+    .size-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 7px;
+    }
+    .pill {
+      position: relative;
+      overflow: hidden;
+      height: max(40px, calc(44 * var(--s)));
+      border: 1px solid var(--pill-border);
+      font-weight: 700;
+      font-size: max(12px, calc(14 * var(--s)));
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-transform: uppercase;
+      background: transparent;
+      transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+    }
+    .pill.on {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--bg);
+    }
+    .panel-cta {
+      width: 100%;
+      height: max(50px, calc(54 * var(--s)));
+      margin-top: 28px;
+      justify-content: center;
+      font-size: max(13px, calc(15 * var(--s)));
+      padding: 0 24px;
+    }
+
+    /* Drop 01 stacked */
+    .drop {
+      background: var(--ink);
+      color: var(--bg);
+    }
+    .drop .pin {
+      position: relative;
+    }
+    .drop .frame {
+      padding: calc(78 * var(--s)) 0 calc(56 * var(--s));
+    }
+    .drop-hd {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 calc(20 * var(--s));
+      margin-bottom: calc(28 * var(--s));
+    }
+    .drop-title {
+      font-size: calc(44 * var(--s));
+      line-height: 0.85;
+      letter-spacing: -0.02em;
+    }
+    .drop-all {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: max(11px, calc(14 * var(--s)));
+      text-transform: uppercase;
+      white-space: nowrap;
+      min-height: 24px;
+      padding: 4px 0;
+      transition: color 0.15s ease;
+    }
+    .drop-all:hover {
+      color: var(--accent);
+    }
+    .drop-all svg {
+      width: 16px;
+      height: 14px;
+      display: block;
+    }
+    .track {
+      display: flex;
+      gap: calc(12 * var(--s));
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      padding: 0 calc(20 * var(--s));
+      -webkit-overflow-scrolling: touch;
+    }
+    .track::-webkit-scrollbar {
+      display: none;
+    }
+    .card {
+      flex: 0 0 calc(290 * var(--s));
+      --cdw: calc(290 * var(--s));
+      scroll-snap-align: start;
+    }
+    .card-photo {
+      width: 100%;
+      aspect-ratio: 438 / 273;
+      background-color: var(--sheet);
+      background-image: var(--img-drop);
+      background-repeat: no-repeat;
+      background-size: calc(var(--cdw) * 1.66976) auto;
+    }
+    .c1 .card-photo { background-position: calc(var(--cdw) * 0.0822) 0; }
+    .c2 .card-photo { background-position: calc(var(--cdw) * -0.75268) 0; }
+    .c3 .card-photo { background-position: calc(var(--cdw) * 0.0822) calc(var(--cdw) * -0.6233); }
+    .c4 .card-photo { background-position: calc(var(--cdw) * -0.75268) calc(var(--cdw) * -0.6233); }
+
+    .card-meta {
+      padding-left: 4px;
+    }
+    .card-lbl {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 14px;
+      font-weight: 700;
+      font-size: max(11px, calc(13 * var(--s)));
+      text-transform: uppercase;
+      color: var(--bg);
+      opacity: 0.85;
+    }
+    .card-lbl .sq {
+      width: 10px;
+      height: 10px;
+    }
+    .card-title {
+      font-weight: 800;
+      font-size: max(18px, calc(21 * var(--s)));
+      text-transform: uppercase;
+      line-height: 1.1;
+      margin-top: 6px;
+    }
+    .card-price {
+      font-weight: 700;
+      font-size: max(13px, calc(15 * var(--s)));
+      margin-top: 5px;
+    }
+    .card-buy {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+      padding-left: 4px;
+    }
+    .card-sizes {
+      display: flex;
+      gap: 4px;
+      flex: 1 1 auto;
+    }
+    .c-sz {
+      flex: 1 1 0;
+      min-width: 26px;
+      height: 32px;
+      border: 1px solid #4A5050;
+      background: transparent;
+      color: var(--bg);
+      font-weight: 700;
+      font-size: 11px;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+    }
+    .c-sz:hover {
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+    .c-sz.on {
+      background: var(--bg);
+      border-color: var(--bg);
+      color: var(--ink);
+    }
+    .card-add {
+      height: 32px;
+      padding: 0 12px;
+      font-size: 11px;
+      justify-content: center;
+      flex: 0 0 auto;
+      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 7px), calc(100% - 7px) 100%, 0 100%);
+    }
+    .prog {
+      margin: calc(28 * var(--s)) calc(20 * var(--s)) 0;
+      height: 4px;
+      background: var(--line);
+      overflow: hidden;
+    }
+    .prog-fill {
+      width: 100%;
+      height: 100%;
+      background: var(--accent);
+      transform-origin: 0 50%;
+      transform: scaleX(0.375);
+      will-change: transform;
+    }
+
+    /* Campaign 02 stacked */
+    .campaign {
+      background: var(--ink);
+      color: var(--bg);
+      margin-top: -1px;
+    }
+    .campaign .frame {
+      padding: calc(40 * var(--s)) calc(20 * var(--s)) calc(70 * var(--s));
+      display: flex;
+      flex-direction: column;
+      gap: calc(32 * var(--s));
+      overflow: hidden;
+    }
+    .camp-copy {
+      order: 1;
+    }
+    .camp-lbl {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: max(11px, calc(14 * var(--s)));
+      text-transform: uppercase;
+      letter-spacing: 0.01em;
+    }
+    .camp-lbl .sq {
+      width: 11px;
+      height: 11px;
+    }
+    .camp-h {
+      margin-top: calc(20 * var(--s));
+    }
+    .camp-h .ln {
+      display: block;
+      will-change: transform, opacity;
+    }
+    .camp-h .l1 {
+      font-size: calc(46 * var(--s));
+      letter-spacing: -0.03em;
+      line-height: 0.9;
+    }
+    .camp-h .l2 {
+      font-size: calc(62 * var(--s));
+      letter-spacing: -0.055em;
+      line-height: 1;
+      margin-top: calc(14 * var(--s));
+    }
+    .camp-btn {
+      width: max(232px, calc(242 * var(--s)));
+      height: max(48px, calc(52 * var(--s)));
+      padding: 0 22px;
+      gap: 12px;
+      margin-top: calc(24 * var(--s));
+      font-size: max(12px, calc(14 * var(--s)));
+    }
+    .camp-btn svg {
+      width: 22px;
+      height: 18px;
+      flex: 0 0 auto;
+    }
+
+    .poster {
+      order: 2;
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      background: var(--poster-frame);
+    }
+    .pimg {
+      position: absolute;
+      inset: -2.2%;
+      background: var(--img-poster) center / cover no-repeat;
+    }
+    .p-star {
+      position: absolute;
+      left: 4%;
+      top: 4%;
+      width: 8%;
+      height: auto;
+      color: var(--accent);
+      z-index: 2;
+    }
+    .p-close {
+      position: absolute;
+      right: 4%;
+      top: 4%;
+      width: 6%;
+      height: 6%;
+      min-width: 24px;
+      min-height: 24px;
+      background: var(--poster-close);
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 3;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .p-close:hover {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+    .p-close svg {
+      width: 52%;
+      height: 52%;
+      display: block;
+    }
+    .hotspot {
+      position: absolute;
+      left: 36%;
+      top: 35%;
+      width: 25%;
+      height: 16%;
+      border: 1.5px solid var(--accent);
+      z-index: 2;
+      transition: opacity 0.18s ease;
+    }
+    .poster.hs-off .hotspot {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .hs-chip {
+      position: absolute;
+      left: 100%;
+      top: -14%;
+      transform: translateY(-100%);
+      background: var(--accent);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: max(11px, calc(12 * var(--s)));
+      line-height: 1;
+      text-transform: uppercase;
+      padding: 6px 9px;
+      white-space: nowrap;
+    }
+    .p-word {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 5.5%;
+      text-align: center;
+      font-size: calc(38 * var(--s));
+      line-height: 1;
+      letter-spacing: -0.01em;
+      color: var(--poster-word);
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    /* =====================================================================
+       FRAME LAYOUT (desktop 1440×900 proportional canvas)
+       ===================================================================== */
+    @media (min-width: 900px) and (min-height: 560px) and (min-aspect-ratio: 11/10) {
+      .nav {
+        height: calc(70 * var(--n));
+        padding: 0 calc(48 * var(--n));
+      }
+      .nav-links {
+        display: flex;
+        position: absolute;
+        left: calc(451 * var(--n));
+      }
+      .nav-right {
+        gap: calc(34 * var(--n));
+      }
+
+      section {
+        height: 100vh;
+      }
+      .frame {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        width: calc(1440 * var(--u));
+        height: calc(900 * var(--u));
+        padding: 0;
+      }
+      .frame > * {
+        position: absolute;
+      }
+
+      .btn-solid,
+      .btn-light,
+      .btn-line {
+        clip-path: polygon(0 0, 100% 0, 100% calc(100% - 13 * var(--u)), calc(100% - 13 * var(--u)) 100%, 0 100%);
+      }
+      .btn-line .fill {
+        inset: max(1.2px, calc(1.6 * var(--u)));
+        clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12.3 * var(--u)), calc(100% - 12.3 * var(--u)) 100%, 0 100%);
+        padding: 0 calc(23.4 * var(--u));
+      }
+
+      /* Hero frame */
+      .hero {
+        min-height: 0;
+        overflow: hidden;
+      }
+      .hero .frame {
+        min-height: 0;
+        padding: 0;
+        overflow: visible;
+      }
+      .hero-ui {
+        left: calc(48 * var(--u));
+        top: calc(300 * var(--u));
+        width: calc(290 * var(--u));
+      }
+      .hero-lbl {
+        gap: calc(14 * var(--u));
+        font-size: max(11px, calc(15.5 * var(--u)));
+        margin-bottom: calc(10 * var(--u));
+      }
+      .hero-star {
+        width: calc(32 * var(--u));
+        height: calc(32 * var(--u));
+        margin-left: calc(-1 * var(--u));
+      }
+      .hero-btn {
+        width: max(224px, calc(268 * var(--u)));
+        height: max(46px, calc(60 * var(--u)));
+        font-size: max(11px, calc(14.2 * var(--u)));
+        gap: clamp(8px, calc(12 * var(--u)), 16px);
+      }
+      .hero-btn.btn-solid {
+        padding: 0 clamp(14px, calc(24 * var(--u)), 24px);
+        margin-top: calc(14 * var(--u));
+      }
+      .hero-btn.btn-line {
+        margin-top: calc(24 * var(--u));
+      }
+      .hero-btn.btn-line .fill {
+        padding: 0 clamp(12.5px, calc(23.4 * var(--u)), 23.4px);
+        gap: clamp(8px, calc(12 * var(--u)), 16px);
+      }
+      .hero-btn svg {
+        width: max(18px, calc(25 * var(--u)));
+        height: max(14px, calc(20 * var(--u)));
+        flex-shrink: 0;
+      }
+      .skater {
+        left: calc(396 * var(--u));
+        top: calc(66 * var(--u));
+        width: calc(672 * var(--u));
+        height: calc(840 * var(--u));
+        bottom: auto;
+        transform: none;
+        aspect-ratio: auto;
+      }
+      .hero h1 {
+        display: block;
+        padding: 0;
+        text-align: left;
+      }
+      .hero h1 .ln {
+        position: absolute;
+      }
+      .hero h1 .l1 {
+        left: calc(24 * var(--u));
+        top: calc(727.7 * var(--u));
+        font-size: calc(168 * var(--u));
+        letter-spacing: -0.056em;
+        line-height: 1;
+      }
+      .hero h1 .l2 {
+        left: calc(950 * var(--u));
+        top: calc(726 * var(--u));
+        font-size: calc(170 * var(--u));
+        letter-spacing: -0.06em;
+        line-height: 1;
+      }
+
+      /* Runway frame */
+      .runway {
+        overflow: hidden;
+      }
+      .runway .frame {
+        padding: 0;
+        overflow: visible;
+      }
+      .runway-title {
+        left: calc(48 * var(--u));
+        top: calc(128 * var(--u));
+        font-size: calc(52 * var(--u));
+      }
+      .ring {
+        inset: 0;
+        height: 100%;
+        margin-top: 0;
+      }
+      .model {
+        width: calc(241 * var(--u));
+        height: calc(595 * var(--u));
+        left: calc((505 - 120.5) * var(--u));
+        bottom: calc(177 * var(--u));
+        margin-left: 0;
+      }
+      .tag-line {
+        width: calc(30 * var(--u));
+      }
+      .tag-chip {
+        font-size: max(11px, calc(12 * var(--u)));
+        padding: calc(6 * var(--u)) calc(8 * var(--u));
+      }
+      .tag-1 {
+        left: calc(545 * var(--u));
+        top: calc(345 * var(--u));
+      }
+      .tag-2 {
+        right: calc((1440 - 465) * var(--u));
+        top: calc(575 * var(--u));
+      }
+
+      .ctrl {
+        left: calc(364 * var(--u));
+        top: calc(762 * var(--u));
+        margin-top: 0;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+      }
+      .ctrl-arrow {
+        width: calc(48 * var(--u));
+        height: calc(48 * var(--u));
+      }
+      .ctrl-arrow svg {
+        width: calc(24 * var(--u));
+        height: calc(24 * var(--u));
+      }
+      .pager {
+        gap: calc(14 * var(--u));
+        margin-left: calc(32 * var(--u));
+        margin-right: calc(34 * var(--u));
+      }
+      .pg-btn {
+        width: calc(34 * var(--u));
+        height: calc(40 * var(--u));
+        font-size: max(12px, calc(19 * var(--u)));
+      }
+      .play-btn {
+        position: absolute;
+        left: calc(484 * var(--u));
+        margin-left: 0;
+        gap: calc(12 * var(--u));
+        font-size: max(12px, calc(19 * var(--u)));
+        white-space: nowrap;
+      }
+      .play-btn svg {
+        width: calc(16 * var(--u));
+        height: calc(18 * var(--u));
+      }
+
+      .panel {
+        left: calc(1016 * var(--u));
+        top: calc(150 * var(--u));
+        width: calc(374 * var(--u));
+        margin-top: 0;
+      }
+      .panel-lbl {
+        gap: calc(11 * var(--u));
+        font-size: max(11px, calc(14 * var(--u)));
+      }
+      .panel-lbl .sq {
+        width: calc(11 * var(--u));
+        height: calc(11 * var(--u));
+      }
+      .panel-name {
+        font-size: calc(27 * var(--u));
+        margin-top: calc(9 * var(--u));
+      }
+      .panel-meta {
+        font-size: max(11px, calc(14.5 * var(--u)));
+        margin-top: calc(6 * var(--u));
+      }
+      .prod-row {
+        gap: calc(22 * var(--u));
+        margin-top: calc(26 * var(--u));
+      }
+      .th {
+        --tw: calc(62 * var(--u));
+      }
+      .prod-name {
+        font-size: max(11px, calc(17 * var(--u)));
+      }
+      .prod-sub {
+        font-size: max(11px, calc(13.5 * var(--u)));
+        margin-top: calc(4 * var(--u));
+      }
+      .size-lbl {
+        font-size: max(11px, calc(13.5 * var(--u)));
+        margin-top: calc(16 * var(--u));
+        margin-bottom: calc(9 * var(--u));
+      }
+      .size-grid {
+        gap: calc(7 * var(--u));
+      }
+      .pill {
+        height: calc(48 * var(--u));
+        font-size: max(11px, calc(16 * var(--u)));
+      }
+      .panel-cta {
+        height: calc(60 * var(--u));
+        font-size: max(11px, calc(17 * var(--u)));
+        margin-top: calc(36 * var(--u));
+      }
+
+      /* Drop 01 frame */
+      .drop {
+        height: 100vh;
+      }
+      .drop .pin {
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        overflow: hidden;
+      }
+      .drop .frame {
+        padding: 0;
+      }
+      .drop-hd {
+        left: calc(48 * var(--u));
+        right: calc(52 * var(--u));
+        top: calc(188 * var(--u));
+        padding: 0;
+        margin: 0;
+      }
+      .drop-title {
+        font-size: calc(74 * var(--u));
+        line-height: 0.8;
+      }
+      .drop-all {
+        font-size: max(11px, calc(16 * var(--u)));
+        gap: calc(10 * var(--u));
+      }
+      .drop-all svg {
+        width: calc(16 * var(--u));
+        height: calc(14 * var(--u));
+      }
+      .track {
+        left: calc(44 * var(--u));
+        top: calc(272 * var(--u));
+        gap: calc(19 * var(--u));
+        padding: 0;
+        overflow: visible;
+        scroll-snap-type: none;
+        will-change: transform;
+      }
+      .card {
+        flex: 0 0 calc(438 * var(--u));
+        --cdw: calc(438 * var(--u));
+        width: calc(438 * var(--u));
+      }
+      .card-photo {
+        width: calc(438 * var(--u));
+        height: calc(273 * var(--u));
+        aspect-ratio: auto;
+      }
+      .card-meta {
+        padding-left: calc(5 * var(--u));
+      }
+      .card-lbl {
+        gap: calc(11 * var(--u));
+        margin-top: calc(15 * var(--u));
+        font-size: max(11px, calc(15 * var(--u)));
+      }
+      .card-lbl .sq {
+        width: calc(11 * var(--u));
+        height: calc(11 * var(--u));
+      }
+      .card-title {
+        font-size: calc(26 * var(--u));
+        margin-top: calc(6 * var(--u));
+      }
+      .card-price {
+        font-size: max(11px, calc(17 * var(--u)));
+        margin-top: calc(5 * var(--u));
+      }
+      .card-buy {
+        padding-left: calc(5 * var(--u));
+        margin-top: calc(14 * var(--u));
+        gap: calc(10 * var(--u));
+      }
+      .card-sizes {
+        gap: calc(5 * var(--u));
+      }
+      .c-sz {
+        height: max(30px, calc(38 * var(--u)));
+        font-size: max(11px, calc(12.5 * var(--u)));
+      }
+      .card-add {
+        height: max(30px, calc(38 * var(--u)));
+        padding: 0 calc(18 * var(--u));
+        font-size: max(11px, calc(12.5 * var(--u)));
+        clip-path: polygon(0 0, 100% 0, 100% calc(100% - 9 * var(--u)), calc(100% - 9 * var(--u)) 100%, 0 100%);
+      }
+      .prog {
+        left: calc(58 * var(--u));
+        top: calc(738 * var(--u));
+        width: calc(1324 * var(--u));
+        height: calc(4.5 * var(--u));
+        margin: 0;
+      }
+
+      /* Campaign 02 frame */
+      .campaign {
+        overflow: hidden;
+      }
+      .campaign .frame {
+        padding: 0;
+        display: block;
+        overflow: visible;
+      }
+      .poster {
+        left: calc(120 * var(--u));
+        top: calc(184 * var(--u));
+        width: calc(530 * var(--u));
+        height: calc(532 * var(--u));
+        aspect-ratio: auto;
+      }
+      .hs-chip {
+        font-size: max(11px, calc(15 * var(--u)));
+        padding: calc(6 * var(--u)) calc(9 * var(--u));
+      }
+      .p-word {
+        font-size: calc(50 * var(--u));
+      }
+      .camp-copy {
+        left: calc(694 * var(--u));
+        top: calc(282 * var(--u));
+      }
+      .camp-lbl {
+        gap: calc(13 * var(--u));
+        font-size: max(11px, calc(17 * var(--u)));
+      }
+      .camp-lbl .sq {
+        width: calc(13 * var(--u));
+        height: calc(13 * var(--u));
+      }
+      .camp-h {
+        margin-top: calc(36 * var(--u));
+      }
+      .camp-h .ln {
+        white-space: nowrap;
+      }
+      .camp-h .l1 {
+        font-size: calc(82 * var(--u));
+      }
+      .camp-h .l2 {
+        font-size: calc(122 * var(--u));
+        line-height: 1;
+        margin-top: calc(22 * var(--u));
+      }
+      .camp-btn {
+        width: max(224px, calc(266 * var(--u)));
+        height: calc(60 * var(--u));
+        padding: 0 clamp(16px, calc(24 * var(--u)), 26px);
+        font-size: max(11px, calc(15 * var(--u)));
+        margin-top: calc(40 * var(--u));
+        gap: 10px;
+      }
+      .camp-btn svg {
+        width: calc(25 * var(--u));
+        height: calc(20 * var(--u));
+      }
+    }
+
+    @media (min-width: 900px) and (max-width: 1120px) and (min-height: 560px) and (min-aspect-ratio: 11/10) {
+      .nav-links {
+        position: static;
+        margin: 0 auto;
+        gap: clamp(14px, calc(24 * var(--n)), 32px);
+      }
+      .nav-right {
+        margin-left: 0;
+        gap: clamp(12px, calc(20 * var(--n)), 28px);
+      }
+    }
+
+    /* Brutalist Cart & Checkout Drawer */
+    .cart-bd {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(13, 13, 13, 0.54);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+    .cart-bd.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .cart-dr {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 81;
+      width: min(100vw, 440px);
+      background: var(--bg);
+      color: var(--ink);
+      border-left: 2px solid var(--ink);
+      display: flex;
+      flex-direction: column;
+      transform: translateX(100%);
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+    .cart-dr.open {
+      transform: translateX(0);
+    }
+    .dr-hd {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 24px;
+      border-bottom: 1.5px solid var(--ink);
+      flex: 0 0 auto;
+    }
+    .dr-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 20px;
+      line-height: 1;
+      letter-spacing: -0.01em;
+    }
+    .dr-title .sq {
+      width: 11px;
+      height: 11px;
+    }
+    .dr-close {
+      width: 34px;
+      height: 34px;
+      border: 1.5px solid var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink);
+      transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    }
+    .dr-close:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+    .dr-close svg {
+      width: 16px;
+      height: 16px;
+    }
+    .dr-body {
+      flex: 1 1 auto;
+      overflow-y: auto;
+      padding: 20px 24px;
+      overscroll-behavior: contain;
+    }
+    .dr-empty {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 12px;
+      padding: 40px 0;
+    }
+    .dr-empty-h {
+      font-weight: 800;
+      font-size: 20px;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+    .dr-empty-p {
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--mid);
+      max-width: 280px;
+    }
+    .dr-empty .btn-solid {
+      height: 48px;
+      padding: 0 22px;
+      margin-top: 8px;
+      font-size: 13px;
+      gap: 12px;
+    }
+    .dr-item {
+      display: flex;
+      gap: 14px;
+      padding: 16px 0;
+      border-bottom: 1px solid rgba(21, 25, 25, 0.14);
+    }
+    .dr-item:first-child {
+      padding-top: 0;
+    }
+    .dr-item .th {
+      --tw: 74px;
+      border: 1px solid rgba(21, 25, 25, 0.1);
+    }
+    .dr-item-info {
+      flex: 1 1 auto;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .dr-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .dr-item-name {
+      font-weight: 800;
+      font-size: 13.5px;
+      text-transform: uppercase;
+      line-height: 1.2;
+    }
+    .dr-item-price {
+      font-weight: 800;
+      font-size: 13.5px;
+      white-space: nowrap;
+    }
+    .dr-item-meta {
+      font-weight: 700;
+      font-size: 11px;
+      text-transform: uppercase;
+      color: var(--mid);
+      margin-top: 4px;
+      letter-spacing: 0.02em;
+    }
+    .dr-item-ctrl {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 12px;
+    }
+    .qty-box {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--pill-border);
+      background: transparent;
+    }
+    .qty-btn {
+      width: 28px;
+      height: 28px;
+      font-weight: 800;
+      font-size: 15px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.12s ease, color 0.12s ease;
+    }
+    .qty-btn:hover {
+      background: var(--ink);
+      color: var(--bg);
+    }
+    .qty-val {
+      min-width: 28px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 12px;
+    }
+    .dr-rm {
+      font-weight: 700;
+      font-size: 11px;
+      text-transform: uppercase;
+      color: var(--mid);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      padding: 4px 0;
+    }
+    .dr-rm:hover {
+      color: var(--ink);
+    }
+    .dr-ft {
+      flex: 0 0 auto;
+      padding: 18px 24px 24px;
+      border-top: 1.5px solid var(--ink);
+      background: var(--bg);
+    }
+    .dr-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      font-size: 12.5px;
+      text-transform: uppercase;
+      color: var(--mid);
+      margin-bottom: 8px;
+    }
+    .dr-row.tot {
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 17px;
+      margin-top: 10px;
+      margin-bottom: 16px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(21, 25, 25, 0.15);
+    }
+    .dr-cta {
+      width: 100%;
+      height: 52px;
+      padding: 0 22px;
+      font-size: 14px;
+      justify-content: center;
+      gap: 12px;
+    }
+    .dr-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      color: var(--mid);
+      margin-bottom: 18px;
+    }
+    .dr-back:hover {
+      color: var(--ink);
+    }
+    .ck-field {
+      margin-bottom: 14px;
+    }
+    .ck-field label {
+      display: block;
+      font-weight: 800;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+    .ck-input, .ck-select {
+      width: 100%;
+      height: 44px;
+      padding: 0 12px;
+      background: #FFFFFF;
+      border: 1.5px solid var(--pill-border);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      border-radius: 0;
+      appearance: none;
+      -webkit-appearance: none;
+    }
+    .ck-input:focus, .ck-select:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    .ck-cod {
+      border: 1.5px solid var(--ink);
+      padding: 12px;
+      background: rgba(79, 127, 174, 0.08);
+      font-size: 12.5px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 6px;
+      margin-bottom: 16px;
+    }
+    .ck-cod .sq {
+      width: 10px;
+      height: 10px;
+    }
+    .ck-err {
+      color: #B42318;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      min-height: 16px;
+    }
+    .ck-ok {
+      padding: 36px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .ck-ok-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 12px;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .ck-ok-badge .sq {
+      width: 10px;
+      height: 10px;
+    }
+    .ck-ok-h {
+      font-size: 26px;
+      line-height: 1.05;
+    }
+    .ck-ok-p {
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--mid);
+    }
+    .ck-ref {
+      border: 1.5px solid var(--ink);
+      padding: 12px 14px;
+      font-weight: 800;
+      font-size: 13px;
+      text-transform: uppercase;
+      display: flex;
+      justify-content: space-between;
+      margin-top: 4px;
+    }
+
+    /* Brutalist toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      z-index: 90;
+      background: var(--ink);
+      color: var(--bg);
+      padding: 12px 18px;
+      font-weight: 800;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%);
+      transform: translate(-50%, 16px);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+      white-space: nowrap;
+    }
+    .toast.on {
+      transform: translate(-50%, 0);
+      opacity: 1;
+    }
+    .toast .sq {
+      width: 9px;
+      height: 9px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Intro overlay -->
+  <div class="ov ov-t" aria-hidden="true">
+    <svg class="ov-star" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 0c.9 6.3 5.7 11.1 12 12-6.3.9-11.1 5.7-12 12-.9-6.3-5.7-11.1-12-12C6.3 11.1 11.1 6.3 12 0z"/>
+    </svg>
+  </div>
+  <div class="ov ov-b" aria-hidden="true">
+    <svg class="ov-star" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 0c.9 6.3 5.7 11.1 12 12-6.3.9-11.1 5.7-12 12-.9-6.3-5.7-11.1-12-12C6.3 11.1 11.1 6.3 12 0z"/>
+    </svg>
+  </div>
+
+  <!-- Fixed navigation -->
+  <header class="nav" id="nav">
+    <button type="button" class="nav-logo bk" data-go="0">KERBSIDE</button>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="#drop" data-go="2">BOUTIQUE</a>
+      <a href="#drop" data-go="2">COLLECTION</a>
+      <a href="#runway" data-go="1">DÉFILÉ</a>
+      <a href="#campaign" data-go="4">CAMPAGNES</a>
+      <a href="#campaign" data-go="4">À PROPOS</a>
+    </nav>
+    <div class="nav-right">
+      <button type="button" class="nav-icon-btn" data-go="2" aria-label="Rechercher dans la collection">
+        <svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="11" cy="11" r="8"/>
+          <line x1="17" y1="17" x2="24" y2="24"/>
+        </svg>
+      </button>
+      <button type="button" class="nav-icon-btn" id="bag-btn" aria-label="Panier" aria-haspopup="dialog" aria-expanded="false">
+        <svg viewBox="0 0 26 28" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M3 9h20l-1.5 17h-17z"/>
+          <path d="M8.5 9V6.5a4.5 4.5 0 0 1 9 0V9"/>
+        </svg>
+        <span class="bag-count" id="bag-count">(0)</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Hero -->
+    <section class="hero" id="hero" aria-label="Accueil">
+      <div class="frame">
+        <div class="hero-ui">
+          <div class="hero-lbl">
+            <svg class="hero-star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 0c.9 6.3 5.7 11.1 12 12-6.3.9-11.1 5.7-12 12-.9-6.3-5.7-11.1-12-12C6.3 11.1 11.1 6.3 12 0z"/>
+            </svg>
+            <span>DROP 01</span>
+          </div>
+          <button type="button" class="btn-solid wipe-btn hero-btn" data-go="2">
+            <span>VOIR LA COLLECTION</span>
+            <svg viewBox="0 0 25 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M1 10h21M14 2l8 8-8 8"/>
+            </svg>
+          </button>
+          <button type="button" class="btn-line hero-btn" data-go="1">
+            <span class="fill">
+              <span>DÉFILÉ</span>
+              <svg viewBox="0 0 25 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M1 10h21M14 2l8 8-8 8"/>
+              </svg>
+            </span>
+          </button>
+        </div>
+
+        <div class="skater" role="img" aria-label="Skateur vu de dos tenant un skateboard noir"></div>
+
+        <h1 id="hero-h1">
+          <span class="ln l1 bk"><span class="sc">RIDE LA</span></span>
+          <span class="ln l2 it"><span class="sc">VILLE<span class="dot">.</span></span></span>
+        </h1>
+      </div>
+    </section>
+
+    <!-- Section 2: Runway -->
+    <section class="runway" id="runway" aria-label="Défilé">
+      <div class="frame">
+        <h2 class="runway-title bk">DÉFILÉ</h2>
+
+        <div class="ring" id="ring" aria-label="Carrousel du défilé">
+          <div class="model" data-i="0" role="img" aria-label="Modèle portant la veste trucker denim et le jean baggy"></div>
+          <div class="model" data-i="1" role="img" aria-label="Modèle portant le hoodie zippé archive et le pantalon cargo"></div>
+          <div class="model" data-i="2" role="img" aria-label="Modèle portant le tee-shirt boxy, le bonnet et le jean baggy"></div>
+
+          <div class="tag tag-1" aria-hidden="true">
+            <span class="tag-line"></span>
+            <span class="tag-chip" id="tag1">HOODIE ARCHIVE</span>
+          </div>
+          <div class="tag tag-2" aria-hidden="true">
+            <span class="tag-line"></span>
+            <span class="tag-chip" id="tag2">PANTALON CARGO</span>
+          </div>
+        </div>
+
+        <div class="ctrl">
+          <button type="button" class="ctrl-arrow" id="btn-prev" aria-label="Look précédent">
+            <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M19 11H4M10 4l-7 7 7 7"/>
+            </svg>
+          </button>
+          <div class="pager" role="tablist" aria-label="Looks du défilé">
+            <button type="button" class="pg-btn on" data-look="0" role="tab" aria-selected="true" aria-label="Look 1">1</button>
+            <button type="button" class="pg-btn" data-look="1" role="tab" aria-selected="false" aria-label="Look 2">2</button>
+            <button type="button" class="pg-btn" data-look="2" role="tab" aria-selected="false" aria-label="Look 3">3</button>
+          </div>
+          <button type="button" class="ctrl-arrow" id="btn-next" aria-label="Look suivant">
+            <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M3 11h15M12 4l7 7-7 7"/>
+            </svg>
+          </button>
+          <button type="button" class="play-btn" id="btn-play" aria-pressed="false" aria-label="Lire le défilé">
+            <svg viewBox="0 0 16 18" aria-hidden="true">
+              <path d="M0 0l16 9-16 9z"/>
+            </svg>
+            <span>LIRE</span>
+          </button>
+        </div>
+
+        <aside class="panel" id="panel" aria-live="polite">
+          <div class="panel-lbl swap">
+            <span class="sq" aria-hidden="true"></span>
+            <span id="p-lbl">LOOK 1 / DROP 01</span>
+          </div>
+          <h3 class="panel-name swap" id="p-name">HOODIE ARCHIVE</h3>
+          <p class="panel-meta swap" id="p-meta">Modèle 185 cm · 72 kg<br>Porte L tee / XL hoodie</p>
+
+          <div class="prod-row swap">
+            <div class="th g-zip" id="p1-th" aria-hidden="true"></div>
+            <div class="prod-info">
+              <div class="prod-name" id="p1-name">HOODIE ZIPPÉ ARCHIVE</div>
+              <div class="prod-sub" id="p1-sub">GRIS LAVÉ · 9 500 DA</div>
+            </div>
+          </div>
+          <div class="size-lbl">CHOISIR LA TAILLE</div>
+          <div class="size-grid" data-row="1" role="group" aria-label="Choisir la taille du haut">
+            <button type="button" class="pill"><span>XS</span></button>
+            <button type="button" class="pill"><span>S</span></button>
+            <button type="button" class="pill"><span>M</span></button>
+            <button type="button" class="pill"><span>L</span></button>
+            <button type="button" class="pill on"><span>XL</span></button>
+          </div>
+
+          <div class="prod-row swap">
+            <div class="th g-jeans" id="p2-th" aria-hidden="true"></div>
+            <div class="prod-info">
+              <div class="prod-name" id="p2-name">JEAN BAGGY DENIM</div>
+              <div class="prod-sub" id="p2-sub">BLEU MOYEN · 8 900 DA</div>
+            </div>
+          </div>
+          <div class="size-lbl">CHOISIR LA TAILLE</div>
+          <div class="size-grid" data-row="2" role="group" aria-label="Choisir la taille du bas">
+            <button type="button" class="pill"><span>XS</span></button>
+            <button type="button" class="pill"><span>S</span></button>
+            <button type="button" class="pill on"><span>M</span></button>
+            <button type="button" class="pill"><span>L</span></button>
+            <button type="button" class="pill"><span>XL</span></button>
+          </div>
+
+          <button type="button" class="btn-solid wipe-btn panel-cta" id="btn-add-look">
+            <span class="swap" id="p-cta">AJOUTER LE LOOK – 18 400 DA</span>
+          </button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 3: Drop 01 -->
+    <section class="drop" id="drop" aria-label="Drop 01">
+      <div class="pin">
+        <div class="frame" id="drop-frame">
+          <div class="drop-hd">
+            <h2 class="drop-title bk">DROP 01</h2>
+            <a href="#drop" class="drop-all" data-go="2">
+              <span>TOUT VOIR</span>
+              <svg viewBox="0 0 16 14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M1 7h13M9 1l6 6-6 6"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="track" id="track">
+            <article class="card c1" data-pid="jeans">
+              <div class="card-photo" role="img" aria-label="Jean Baggy Denim Bleu Moyen"></div>
+              <div class="card-meta">
+                <div class="card-lbl"><span class="sq" aria-hidden="true"></span><span>1 / BAS</span></div>
+                <h3 class="card-title">JEAN BAGGY DENIM</h3>
+                <div class="card-price">8 900 DA</div>
+              </div>
+              <div class="card-buy">
+                <div class="card-sizes" role="group" aria-label="Taille Jean Baggy Denim">
+                  <button type="button" class="c-sz">XS</button>
+                  <button type="button" class="c-sz">S</button>
+                  <button type="button" class="c-sz on">M</button>
+                  <button type="button" class="c-sz">L</button>
+                  <button type="button" class="c-sz">XL</button>
+                </div>
+                <button type="button" class="btn-light wipe-btn card-add" data-add="jeans"><span>AJOUTER</span></button>
+              </div>
+            </article>
+            <article class="card c2" data-pid="tee">
+              <div class="card-photo" role="img" aria-label="Tee-shirt Boxy Gris Lavé"></div>
+              <div class="card-meta">
+                <div class="card-lbl"><span class="sq" aria-hidden="true"></span><span>2 / HAUTS</span></div>
+                <h3 class="card-title">TEE-SHIRT BOXY</h3>
+                <div class="card-price">4 900 DA</div>
+              </div>
+              <div class="card-buy">
+                <div class="card-sizes" role="group" aria-label="Taille Tee-shirt Boxy">
+                  <button type="button" class="c-sz">XS</button>
+                  <button type="button" class="c-sz">S</button>
+                  <button type="button" class="c-sz">M</button>
+                  <button type="button" class="c-sz on">L</button>
+                  <button type="button" class="c-sz">XL</button>
+                </div>
+                <button type="button" class="btn-light wipe-btn card-add" data-add="tee"><span>AJOUTER</span></button>
+              </div>
+            </article>
+            <article class="card c3" data-pid="zip">
+              <div class="card-photo" role="img" aria-label="Hoodie Zippé Archive Gris Lavé"></div>
+              <div class="card-meta">
+                <div class="card-lbl"><span class="sq" aria-hidden="true"></span><span>3 / HOODIES</span></div>
+                <h3 class="card-title">HOODIE ZIPPÉ ARCHIVE</h3>
+                <div class="card-price">9 500 DA</div>
+              </div>
+              <div class="card-buy">
+                <div class="card-sizes" role="group" aria-label="Taille Hoodie Zippé Archive">
+                  <button type="button" class="c-sz">XS</button>
+                  <button type="button" class="c-sz">S</button>
+                  <button type="button" class="c-sz">M</button>
+                  <button type="button" class="c-sz on">L</button>
+                  <button type="button" class="c-sz">XL</button>
+                </div>
+                <button type="button" class="btn-light wipe-btn card-add" data-add="zip"><span>AJOUTER</span></button>
+              </div>
+            </article>
+            <article class="card c4" data-pid="jacket">
+              <div class="card-photo" role="img" aria-label="Veste Trucker Denim Bleu Moyen"></div>
+              <div class="card-meta">
+                <div class="card-lbl"><span class="sq" aria-hidden="true"></span><span>4 / VESTES</span></div>
+                <h3 class="card-title">VESTE TRUCKER DENIM</h3>
+                <div class="card-price">12 500 DA</div>
+              </div>
+              <div class="card-buy">
+                <div class="card-sizes" role="group" aria-label="Taille Veste Trucker Denim">
+                  <button type="button" class="c-sz">XS</button>
+                  <button type="button" class="c-sz">S</button>
+                  <button type="button" class="c-sz">M</button>
+                  <button type="button" class="c-sz on">L</button>
+                  <button type="button" class="c-sz">XL</button>
+                </div>
+                <button type="button" class="btn-light wipe-btn card-add" data-add="jacket"><span>AJOUTER</span></button>
+              </div>
+            </article>
+          </div>
+
+          <div class="prog" aria-hidden="true">
+            <div class="prog-fill" id="prog-fill"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Campaign 02 -->
+    <section class="campaign" id="campaign" aria-label="Campagne 02">
+      <div class="frame">
+        <div class="poster" id="poster">
+          <div class="pimg" role="img" aria-label="Photo vue de dessus d'un skateur traversant un passage piéton"></div>
+          <svg class="p-star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0c.9 6.3 5.7 11.1 12 12-6.3.9-11.1 5.7-12 12-.9-6.3-5.7-11.1-12-12C6.3 11.1 11.1 6.3 12 0z"/>
+          </svg>
+          <button type="button" class="p-close" id="p-close" aria-label="Afficher ou masquer l'étiquette produit" aria-pressed="false">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M3 3l10 10M13 3L3 13"/>
+            </svg>
+          </button>
+          <div class="hotspot" id="hotspot">
+            <span class="hs-chip">TEE-SHIRT ARCHIVE</span>
+          </div>
+          <div class="p-word bk" aria-hidden="true">KERBSIDE</div>
+        </div>
+
+        <div class="camp-copy">
+          <div class="camp-lbl">
+            <span class="sq" aria-hidden="true"></span>
+            <span>CAMPAGNE 02</span>
+          </div>
+          <h2 class="camp-h">
+            <span class="ln l1 bk" id="camp-l1">KERBSIDE SUR</span>
+            <span class="ln l2 it" id="camp-l2">BÉTON.</span>
+          </h2>
+          <button type="button" class="btn-light wipe-btn camp-btn" data-go="2">
+            <span>VOIR LA CAMPAGNE</span>
+            <svg viewBox="0 0 25 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M1 10h21M14 2l8 8-8 8"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cart & Checkout Drawer -->
+  <div class="cart-bd" id="cart-bd" aria-hidden="true"></div>
+  <aside class="cart-dr" id="cart-dr" role="dialog" aria-modal="true" aria-labelledby="dr-heading" aria-hidden="true">
+    <div class="dr-hd">
+      <h2 class="dr-title bk" id="dr-heading">
+        <span class="sq" aria-hidden="true"></span>
+        <span id="dr-title-text">PANIER (0)</span>
+      </h2>
+      <button type="button" class="dr-close" id="dr-close" aria-label="Fermer le panier">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M3 3l10 10M13 3L3 13"/>
+        </svg>
+      </button>
+    </div>
+    <div class="dr-body" id="dr-body"></div>
+    <div class="dr-ft" id="dr-ft"></div>
+  </aside>
+
+  <!-- Confirmation Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="sq" aria-hidden="true"></span>
+    <span id="toast-msg"></span>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var root = document.documentElement;
+      var mqFrame = window.matchMedia('(min-width:900px) and (min-height:560px) and (min-aspect-ratio:11/10)');
+
+      var nav = document.getElementById('nav');
+      var heroSec = document.getElementById('hero');
+      var heroH1 = document.getElementById('hero-h1');
+      var heroL1 = heroH1.querySelector('.l1');
+      var heroL2 = heroH1.querySelector('.l2');
+      var heroSc1 = heroL1.querySelector('.sc');
+      var heroSc2 = heroL2.querySelector('.sc');
+      var heroDot = heroL2.querySelector('.dot');
+
+      var runwaySec = document.getElementById('runway');
+      var ring = document.getElementById('ring');
+      var models = Array.prototype.slice.call(ring.querySelectorAll('.model'));
+      var tag1 = document.getElementById('tag1');
+      var tag2 = document.getElementById('tag2');
+      var panel = document.getElementById('panel');
+      var pLbl = document.getElementById('p-lbl');
+      var pName = document.getElementById('p-name');
+      var pMeta = document.getElementById('p-meta');
+      var p1Th = document.getElementById('p1-th');
+      var p1Name = document.getElementById('p1-name');
+      var p1Sub = document.getElementById('p1-sub');
+      var p2Th = document.getElementById('p2-th');
+      var p2Name = document.getElementById('p2-name');
+      var p2Sub = document.getElementById('p2-sub');
+      var pCta = document.getElementById('p-cta');
+      var btnPrev = document.getElementById('btn-prev');
+      var btnNext = document.getElementById('btn-next');
+      var btnPlay = document.getElementById('btn-play');
+      var btnAddLook = document.getElementById('btn-add-look');
+      var pgBtns = Array.prototype.slice.call(document.querySelectorAll('.pg-btn'));
+      var bagCountEl = document.getElementById('bag-count');
+
+      var dropSec = document.getElementById('drop');
+      var dropFrame = document.getElementById('drop-frame');
+      var track = document.getElementById('track');
+      var progFill = document.getElementById('prog-fill');
+
+      var campSec = document.getElementById('campaign');
+      var campL1 = document.getElementById('camp-l1');
+      var campL2 = document.getElementById('camp-l2');
+      var poster = document.getElementById('poster');
+      var pClose = document.getElementById('p-close');
+
+      var sections = [heroSec, runwaySec, dropSec, dropSec, campSec];
+
+      var bagCount = 0;
+      var introUnlocked = false;
+      var isFrame = mqFrame.matches;
+      var cw = root.clientWidth || window.innerWidth;
+      var vh = window.innerHeight;
+      var u = 1;
+      var trackMax = 0;
+
+      function formatDA(n) {
+        return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' DA';
+      }
+
+      var CATALOG = {
+        jeans:  { id: 'jeans',  th: 'g-jeans',  name: 'JEAN BAGGY DENIM',     color: 'BLEU MOYEN', price: 8900 },
+        tee:    { id: 'tee',    th: 'g-tee',    name: 'TEE-SHIRT BOXY',       color: 'GRIS LAVÉ',  price: 4900 },
+        zip:    { id: 'zip',    th: 'g-zip',    name: 'HOODIE ZIPPÉ ARCHIVE', color: 'GRIS LAVÉ',  price: 9500 },
+        jacket: { id: 'jacket', th: 'g-jacket', name: 'VESTE TRUCKER DENIM',  color: 'BLEU MOYEN', price: 12500 }
+      };
+
+      // Runway look data (French + DA)
+      var LM = [1, 2, 0];
+      var LOOKS = [
+        {
+          lbl: 'LOOK 1 / DROP 01',
+          name: 'HOODIE ARCHIVE',
+          meta: 'Modèle 185 cm · 72 kg<br>Porte L tee / XL hoodie',
+          t1: 'HOODIE ARCHIVE',
+          t2: 'PANTALON CARGO',
+          p1: { id: 'zip', size: 'XL' },
+          p2: { id: 'jeans', size: 'M' }
+        },
+        {
+          lbl: 'LOOK 2 / DROP 01',
+          name: 'TEE-SHIRT KERB',
+          meta: 'Modèle 182 cm · 70 kg<br>Porte L tee / M jean',
+          t1: 'TEE-SHIRT BOXY',
+          t2: 'JEAN BAGGY',
+          p1: { id: 'tee', size: 'L' },
+          p2: { id: 'jeans', size: 'M' }
+        },
+        {
+          lbl: 'LOOK 3 / DROP 01',
+          name: 'VESTE TRUCKER DENIM',
+          meta: 'Modèle 184 cm · 74 kg<br>Porte L veste / M jean',
+          t1: 'VESTE TRUCKER',
+          t2: 'JEAN BAGGY',
+          p1: { id: 'jacket', size: 'L' },
+          p2: { id: 'jeans', size: 'M' }
+        }
+      ];
+
+      function lookTotal(d) {
+        return CATALOG[d.p1.id].price + CATALOG[d.p2.id].price;
+      }
+      function lookCta(d) {
+        return 'AJOUTER LE LOOK – ' + formatDA(lookTotal(d));
+      }
+
+      var curLook = 0;
+      var stepping = false;
+      var queuedDir = 0;
+      var activeAnims = [];
+      var userPaused = false;
+      var playing = false;
+      var autoTimer = null;
+      var autoStarted = false;
+
+      // Keyframe timeline constants (section 7)
+      var DUR = 850;
+      var T_END = 0.867;
+      var KT = [];
+      for (var i = 0; i < 52; i++) KT.push(i / 60);
+      KT.push(T_END);
+
+      var C2L = [[0, 0.5, 350, 149], [0.5, 0.82, 149, 186]];
+      var R2C = [[0, 0.3, 520, 557], [0.3, 0.82, 557, 354]];
+      var L2R = [[0, 0.8, 187, 521]];
+
+      function clamp(v, lo, hi) {
+        return v < lo ? lo : v > hi ? hi : v;
+      }
+
+      function easeOutCubic(t) {
+        var k = 1 - t;
+        return 1 - k * k * k;
+      }
+
+      function evalPath(phases, t) {
+        for (var j = 0; j < phases.length; j++) {
+          var p = phases[j];
+          if (t <= p[0]) return p[2];
+          if (t < p[1]) {
+            var k = (t - p[0]) / (p[1] - p[0]);
+            return p[2] + (p[3] - p[2]) * (1 - Math.cos(Math.PI * k)) / 2;
+          }
+        }
+        return phases[phases.length - 1][3];
+      }
+
+      function reelToFrame(rx) {
+        return rx <= 352
+          ? 505 + (rx - 352) * 260 / 165
+          : 505 + (rx - 352) * 265 / 168;
+      }
+
+      function slotScaleX() {
+        if (isFrame) return u;
+        var mh = models[0].offsetHeight || 361;
+        return (mh / 595) * 0.8;
+      }
+
+      function modelStyle(fx, isBack, t) {
+        var sx = slotScaleX();
+        var tx = (fx - 505) * sx;
+        var s, o;
+        if (isBack) {
+          var sn = Math.sin(Math.PI * clamp(t / T_END, 0, 1));
+          s = 0.8 - 0.1 * sn;
+          o = 0.6 - 0.42 * sn;
+        } else {
+          var k = Math.min(1.25, Math.abs(fx - 505) / 262);
+          s = 1 - 0.2 * k;
+          o = 1 - 0.4 * k;
+        }
+        return {
+          transform: 'translate3d(' + tx.toFixed(2) + 'px,0,0) scale(' + s.toFixed(4) + ')',
+          opacity: o.toFixed(4)
+        };
+      }
+
+      function getSlotsForLook(lk) {
+        var c = LM[lk];
+        var r = LM[(lk + 1) % 3];
+        var l = LM[(lk + 2) % 3];
+        return { l: l, c: c, r: r };
+      }
+
+      function placeRing(lk) {
+        var sl = getSlotsForLook(lk);
+        var map = {};
+        map[sl.l] = { x: 245, z: 2 };
+        map[sl.c] = { x: 505, z: 3 };
+        map[sl.r] = { x: 770, z: 2 };
+        models.forEach(function (el) {
+          var idx = Number(el.getAttribute('data-i'));
+          var cfg = map[idx];
+          var st = modelStyle(cfg.x, false, 0);
+          el.style.transform = st.transform;
+          el.style.opacity = st.opacity;
+          el.style.zIndex = String(cfg.z);
+        });
+      }
+
+      function setSizeForRow(rowNum, targetSize) {
+        var grid = panel.querySelector('.size-grid[data-row="' + rowNum + '"]');
+        if (!grid) return;
+        Array.prototype.forEach.call(grid.querySelectorAll('.pill'), function (btn) {
+          btn.classList.toggle('on', btn.textContent.trim() === targetSize);
+        });
+      }
+
+      function updatePager(lk) {
+        pgBtns.forEach(function (btn, idx) {
+          var on = idx === lk;
+          btn.classList.toggle('on', on);
+          btn.setAttribute('aria-selected', on ? 'true' : 'false');
+        });
+      }
+
+      function fillLookData(lk) {
+        var d = LOOKS[lk];
+        var item1 = CATALOG[d.p1.id];
+        var item2 = CATALOG[d.p2.id];
+        tag1.textContent = d.t1;
+        tag2.textContent = d.t2;
+        pLbl.textContent = d.lbl;
+        pName.textContent = d.name;
+        pMeta.innerHTML = d.meta;
+        p1Th.className = 'th ' + item1.th;
+        p1Name.textContent = item1.name;
+        p1Sub.textContent = item1.color + ' · ' + formatDA(item1.price);
+        p2Th.className = 'th ' + item2.th;
+        p2Name.textContent = item2.name;
+        p2Sub.textContent = item2.color + ' · ' + formatDA(item2.price);
+        pCta.textContent = lookCta(d);
+        setSizeForRow(1, d.p1.size);
+        setSizeForRow(2, d.p2.size);
+      }
+
+      function buildKeyframes(path, isBack, reverse) {
+        var frames = [];
+        for (var j = 0; j < KT.length; j++) {
+          var t = KT[j];
+          var tt = reverse ? T_END - t : t;
+          var rx = evalPath(path, tt);
+          var fx = reelToFrame(rx);
+          var st = modelStyle(fx, isBack, t);
+          frames.push({
+            offset: t / T_END,
+            transform: st.transform,
+            opacity: Number(st.opacity)
+          });
+        }
+        return frames;
+      }
+
+      function cancelActiveAnims() {
+        activeAnims.forEach(function (a) {
+          try { a.commitStyles(); } catch (e) {}
+          try { a.cancel(); } catch (e) {}
+        });
+        activeAnims = [];
+      }
+
+      function stepRing(dir) {
+        if (dir !== 1 && dir !== -1) return;
+        if (stepping) {
+          queuedDir = dir;
+          return;
+        }
+        var nextLook = (curLook + dir + 3) % 3;
+        var sl = getSlotsForLook(curLook);
+        updatePager(nextLook);
+
+        stepping = true;
+        ring.classList.add('tags-off');
+        panel.classList.add('panel-off');
+
+        var specs;
+        if (dir === 1) {
+          specs = [
+            { idx: sl.c, path: C2L, back: false, z: 2, rev: false },
+            { idx: sl.r, path: R2C, back: false, z: 3, rev: false },
+            { idx: sl.l, path: L2R, back: true,  z: 1, rev: false }
+          ];
+        } else {
+          specs = [
+            { idx: sl.c, path: R2C, back: false, z: 2, rev: true },
+            { idx: sl.l, path: C2L, back: false, z: 3, rev: true },
+            { idx: sl.r, path: L2R, back: true,  z: 1, rev: true }
+          ];
+        }
+
+        activeAnims = specs.map(function (sp) {
+          var el = models[sp.idx];
+          el.style.zIndex = String(sp.z);
+          var kf = buildKeyframes(sp.path, sp.back, sp.rev);
+          return el.animate(kf, {
+            duration: DUR,
+            easing: 'linear',
+            fill: 'forwards'
+          });
+        });
+
+        Promise.all(activeAnims.map(function (a) { return a.finished; }))
+          .catch(function () {})
+          .then(function () {
+            cancelActiveAnims();
+            curLook = nextLook;
+            placeRing(curLook);
+            fillLookData(curLook);
+            ring.classList.remove('tags-off');
+            panel.classList.remove('panel-off');
+            stepping = false;
+
+            if (queuedDir !== 0) {
+              var q = queuedDir;
+              queuedDir = 0;
+              stepRing(q);
+            }
+          });
+      }
+
+      function jumpToLook(target) {
+        if (target === curLook && !stepping) return;
+        var diff = (target - curLook + 3) % 3;
+        var dir = diff === 1 ? 1 : -1;
+        stepRing(dir);
+      }
+
+      // Autoplay management
+      function setPlayUI(isOn) {
+        btnPlay.setAttribute('aria-pressed', isOn ? 'true' : 'false');
+      }
+
+      function stopAutoplayTimer() {
+        if (autoTimer !== null) {
+          clearTimeout(autoTimer);
+          clearInterval(autoTimer);
+          autoTimer = null;
+        }
+      }
+
+      function pauseAutoplay() {
+        userPaused = true;
+        playing = false;
+        stopAutoplayTimer();
+        setPlayUI(false);
+      }
+
+      function startAutoplay() {
+        if (userPaused || autoTimer !== null) return;
+        playing = true;
+        setPlayUI(true);
+        var delay = autoStarted ? 1550 : 520;
+        autoStarted = true;
+        autoTimer = setTimeout(function () {
+          autoTimer = null;
+          if (!playing || userPaused) return;
+          stepRing(1);
+          autoTimer = setInterval(function () {
+            if (!playing || userPaused) {
+              stopAutoplayTimer();
+              return;
+            }
+            stepRing(1);
+          }, 1550);
+        }, delay);
+      }
+
+      function checkRunwayVisibility() {
+        if (userPaused) return;
+        var r = runwaySec.getBoundingClientRect();
+        var inView = r.top < vh * 0.6 && r.bottom > vh * 0.4;
+        if (inView) {
+          startAutoplay();
+        } else {
+          playing = false;
+          stopAutoplayTimer();
+          setPlayUI(false);
+        }
+      }
+
+      // Controls wiring
+      btnPrev.addEventListener('click', function () {
+        pauseAutoplay();
+        stepRing(-1);
+      });
+      btnNext.addEventListener('click', function () {
+        pauseAutoplay();
+        stepRing(1);
+      });
+      pgBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          pauseAutoplay();
+          var target = Number(btn.getAttribute('data-look'));
+          jumpToLook(target);
+        });
+      });
+      btnPlay.addEventListener('click', function () {
+        if (userPaused || !playing) {
+          userPaused = false;
+          autoStarted = true;
+          playing = true;
+          setPlayUI(true);
+          stopAutoplayTimer();
+          stepRing(1);
+          autoTimer = setInterval(function () {
+            if (!playing || userPaused) {
+              stopAutoplayTimer();
+              return;
+            }
+            stepRing(1);
+          }, 1550);
+        } else {
+          pauseAutoplay();
+        }
+      });
+
+      // Pointer drag on ring
+      var dragging = false;
+      var dragStartX = 0;
+      var dragId = null;
+
+      ring.addEventListener('pointerdown', function (e) {
+        if (e.button !== 0 && e.pointerType === 'mouse') return;
+        dragging = true;
+        dragStartX = e.clientX;
+        dragId = e.pointerId;
+        ring.classList.add('dragging');
+        try { ring.setPointerCapture(dragId); } catch (err) {}
+      });
+
+      ring.addEventListener('pointermove', function (e) {
+        if (!dragging || e.pointerId !== dragId) return;
+        var dx = e.clientX - dragStartX;
+        if (Math.abs(dx) >= 40) {
+          dragging = false;
+          ring.classList.remove('dragging');
+          try { ring.releasePointerCapture(dragId); } catch (err) {}
+          pauseAutoplay();
+          stepRing(dx < 0 ? 1 : -1);
+        }
+      });
+
+      function endDrag(e) {
+        if (!dragging) return;
+        if (e && dragId !== null && e.pointerId !== dragId) return;
+        dragging = false;
+        ring.classList.remove('dragging');
+        try { ring.releasePointerCapture(dragId); } catch (err) {}
+      }
+      ring.addEventListener('pointerup', endDrag);
+      ring.addEventListener('pointercancel', endDrag);
+
+      // Size pills
+      Array.prototype.forEach.call(panel.querySelectorAll('.size-grid'), function (grid) {
+        grid.addEventListener('click', function (e) {
+          var btn = e.target.closest('.pill');
+          if (!btn) return;
+          Array.prototype.forEach.call(grid.querySelectorAll('.pill'), function (p) {
+            p.classList.toggle('on', p === btn);
+          });
+        });
+      });
+
+      // Toast & Cart / Checkout Drawer
+      var bagBtn = document.getElementById('bag-btn');
+      var cartBd = document.getElementById('cart-bd');
+      var cartDr = document.getElementById('cart-dr');
+      var drClose = document.getElementById('dr-close');
+      var drTitleText = document.getElementById('dr-title-text');
+      var drBody = document.getElementById('dr-body');
+      var drFt = document.getElementById('dr-ft');
+      var toastEl = document.getElementById('toast');
+      var toastMsg = document.getElementById('toast-msg');
+      var toastTimer = null;
+
+      var CART_KEY = 'kerbside_cart_v1';
+      var cart = [];
+      var drawerOpen = false;
+      var drawerView = 'cart'; // 'cart' | 'checkout' | 'done'
+      var lastOrder = null;
+
+      try {
+        var saved = localStorage.getItem(CART_KEY);
+        if (saved) {
+          var parsed = JSON.parse(saved);
+          if (Array.isArray(parsed)) {
+            cart = parsed.filter(function (it) {
+              return it && CATALOG[it.id] && it.size && it.qty > 0;
+            });
+          }
+        }
+      } catch (e) {}
+
+      function saveCart() {
+        try { localStorage.setItem(CART_KEY, JSON.stringify(cart)); } catch (e) {}
+      }
+
+      function cartQty() {
+        return cart.reduce(function (sum, it) { return sum + it.qty; }, 0);
+      }
+
+      function cartSubtotal() {
+        return cart.reduce(function (sum, it) { return sum + CATALOG[it.id].price * it.qty; }, 0);
+      }
+
+      function syncBagCount() {
+        bagCount = cartQty();
+        bagCountEl.textContent = '(' + bagCount + ')';
+        if (drawerView === 'checkout') {
+          drTitleText.textContent = 'COMMANDE';
+        } else if (drawerView === 'done') {
+          drTitleText.textContent = 'CONFIRMATION';
+        } else {
+          drTitleText.textContent = 'PANIER (' + bagCount + ')';
+        }
+      }
+
+      function showToast(msg) {
+        toastMsg.textContent = msg;
+        toastEl.classList.add('on');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove('on');
+          toastTimer = null;
+        }, 2200);
+      }
+
+      function addToCart(pid, size, qty) {
+        if (!CATALOG[pid]) return;
+        var found = null;
+        for (var j = 0; j < cart.length; j++) {
+          if (cart[j].id === pid && cart[j].size === size) {
+            found = cart[j];
+            break;
+          }
+        }
+        if (found) found.qty += qty;
+        else cart.push({ id: pid, size: size, qty: qty });
+        saveCart();
+        syncBagCount();
+        if (drawerOpen) renderDrawer();
+      }
+
+      function setItemQty(pid, size, delta) {
+        for (var j = 0; j < cart.length; j++) {
+          if (cart[j].id === pid && cart[j].size === size) {
+            cart[j].qty += delta;
+            if (cart[j].qty <= 0) cart.splice(j, 1);
+            break;
+          }
+        }
+        saveCart();
+        syncBagCount();
+        renderDrawer();
+      }
+
+      function removeItem(pid, size) {
+        cart = cart.filter(function (it) {
+          return !(it.id === pid && it.size === size);
+        });
+        saveCart();
+        syncBagCount();
+        renderDrawer();
+      }
+
+      function escapeHtml(str) {
+        return String(str).replace(/[&<>"']/g, function (c) {
+          return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+        });
+      }
+
+      var WILAYAS = [
+        '16 – Alger', '31 – Oran', '25 – Constantine', '23 – Annaba',
+        '09 – Blida', '06 – Béjaïa', '15 – Tizi Ouzou', '19 – Sétif',
+        '13 – Tlemcen', '05 – Batna', '07 – Biskra', '27 – Mostaganem',
+        '22 – Sidi Bel Abbès', '29 – Mascara', '35 – Boumerdès', '42 – Tipaza'
+      ];
+
+      function renderDrawer() {
+        syncBagCount();
+
+        if (drawerView === 'done' && lastOrder) {
+          drBody.innerHTML =
+            '<div class="ck-ok">' +
+              '<div class="ck-ok-badge"><span class="sq" aria-hidden="true"></span><span>COMMANDE VALIDÉE</span></div>' +
+              '<h3 class="ck-ok-h bk">MERCI ' + escapeHtml(lastOrder.name.toUpperCase()) + '.</h3>' +
+              '<p class="ck-ok-p">Votre commande sera expédiée vers <strong>' + escapeHtml(lastOrder.wilaya) + '</strong> avec paiement à la livraison. Notre équipe vous contactera au <strong>' + escapeHtml(lastOrder.phone) + '</strong>.</p>' +
+              '<div class="ck-ref"><span>RÉFÉRENCE</span><span>' + escapeHtml(lastOrder.ref) + '</span></div>' +
+              '<div class="ck-ref"><span>TOTAL COD</span><span>' + formatDA(lastOrder.total) + '</span></div>' +
+            '</div>';
+          drFt.innerHTML =
+            '<button type="button" class="btn-solid wipe-btn dr-cta" id="dr-continue"><span>CONTINUER</span></button>';
+          var contBtn = document.getElementById('dr-continue');
+          if (contBtn) contBtn.addEventListener('click', closeDrawer);
+          return;
+        }
+
+        if (cart.length === 0) {
+          drawerView = 'cart';
+          syncBagCount();
+          drBody.innerHTML =
+            '<div class="dr-empty">' +
+              '<h3 class="dr-empty-h">VOTRE PANIER EST VIDE</h3>' +
+              '<p class="dr-empty-p">Découvrez les pièces essentielles du Drop 01 et composez votre silhouette.</p>' +
+              '<button type="button" class="btn-solid wipe-btn" id="dr-go-drop"><span>VOIR DROP 01</span></button>' +
+            '</div>';
+          drFt.innerHTML = '';
+          var goDrop = document.getElementById('dr-go-drop');
+          if (goDrop) {
+            goDrop.addEventListener('click', function () {
+              closeDrawer();
+              scrollToSection(2);
+            });
+          }
+          return;
+        }
+
+        var sub = cartSubtotal();
+        if (drawerView === 'checkout') {
+          var opts = WILAYAS.map(function (w) {
+            return '<option value="' + escapeHtml(w) + '">' + escapeHtml(w) + '</option>';
+          }).join('');
+          drBody.innerHTML =
+            '<button type="button" class="dr-back" id="dr-back-cart">← RETOUR AU PANIER</button>' +
+            '<form id="ck-form" novalidate>' +
+              '<div class="ck-field"><label for="ck-name">NOM COMPLET</label><input class="ck-input" id="ck-name" type="text" placeholder="Ex. Amine Benali" required /></div>' +
+              '<div class="ck-field"><label for="ck-phone">TÉLÉPHONE</label><input class="ck-input" id="ck-phone" type="tel" placeholder="05XX XX XX XX" required /></div>' +
+              '<div class="ck-field"><label for="ck-wilaya">WILAYA</label><select class="ck-select" id="ck-wilaya" required>' + opts + '</select></div>' +
+              '<div class="ck-field"><label for="ck-addr">ADRESSE DE LIVRAISON</label><input class="ck-input" id="ck-addr" type="text" placeholder="Rue, quartier, commune" required /></div>' +
+              '<div class="ck-cod"><span class="sq" aria-hidden="true"></span><span>PAIEMENT À LA LIVRAISON (ESPÈCES)</span></div>' +
+              '<div class="ck-err" id="ck-err" role="alert"></div>' +
+            '</form>';
+          drFt.innerHTML =
+            '<div class="dr-row"><span>' + cartQty() + ' ARTICLE' + (cartQty() > 1 ? 'S' : '') + '</span><span>' + formatDA(sub) + '</span></div>' +
+            '<div class="dr-row"><span>LIVRAISON</span><span>OFFERTE</span></div>' +
+            '<div class="dr-row tot"><span>TOTAL</span><span>' + formatDA(sub) + '</span></div>' +
+            '<button type="submit" form="ck-form" class="btn-solid wipe-btn dr-cta" id="ck-submit"><span>CONFIRMER – ' + formatDA(sub) + '</span></button>';
+
+          var backBtn = document.getElementById('dr-back-cart');
+          if (backBtn) {
+            backBtn.addEventListener('click', function () {
+              drawerView = 'cart';
+              renderDrawer();
+            });
+          }
+          var form = document.getElementById('ck-form');
+          if (form) {
+            form.addEventListener('submit', function (e) {
+              e.preventDefault();
+              var name = document.getElementById('ck-name').value.trim();
+              var phone = document.getElementById('ck-phone').value.trim();
+              var wilaya = document.getElementById('ck-wilaya').value;
+              var addr = document.getElementById('ck-addr').value.trim();
+              var err = document.getElementById('ck-err');
+
+              if (name.length < 2) { err.textContent = 'Veuillez saisir votre nom complet.'; return; }
+              if (phone.replace(/\D/g, '').length < 9) { err.textContent = 'Veuillez saisir un numéro de téléphone valide.'; return; }
+              if (addr.length < 4) { err.textContent = 'Veuillez préciser votre adresse de livraison.'; return; }
+
+              err.textContent = '';
+              var code = '#KS-' + String(Math.floor(1000 + Math.random() * 9000));
+              lastOrder = { name: name, phone: phone, wilaya: wilaya, addr: addr, ref: code, total: sub };
+              cart = [];
+              saveCart();
+              drawerView = 'done';
+              renderDrawer();
+              showToast('Commande confirmée');
+            });
+          }
+          return;
+        }
+
+        // Cart list view
+        drBody.innerHTML = cart.map(function (it) {
+          var p = CATALOG[it.id];
+          return (
+            '<div class="dr-item">' +
+              '<div class="th ' + p.th + '" aria-hidden="true"></div>' +
+              '<div class="dr-item-info">' +
+                '<div>' +
+                  '<div class="dr-item-top">' +
+                    '<div class="dr-item-name">' + escapeHtml(p.name) + '</div>' +
+                    '<div class="dr-item-price">' + formatDA(p.price * it.qty) + '</div>' +
+                  '</div>' +
+                  '<div class="dr-item-meta">' + escapeHtml(p.color) + ' · TAILLE ' + escapeHtml(it.size) + '</div>' +
+                '</div>' +
+                '<div class="dr-item-ctrl">' +
+                  '<div class="qty-box">' +
+                    '<button type="button" class="qty-btn" data-dec="' + it.id + '" data-sz="' + it.size + '" aria-label="Diminuer la quantité">−</button>' +
+                    '<span class="qty-val">' + it.qty + '</span>' +
+                    '<button type="button" class="qty-btn" data-inc="' + it.id + '" data-sz="' + it.size + '" aria-label="Augmenter la quantité">+</button>' +
+                  '</div>' +
+                  '<button type="button" class="dr-rm" data-rm="' + it.id + '" data-sz="' + it.size + '">RETIRER</button>' +
+                '</div>' +
+              '</div>' +
+            '</div>'
+          );
+        }).join('');
+
+        drFt.innerHTML =
+          '<div class="dr-row"><span>SOUS-TOTAL</span><span>' + formatDA(sub) + '</span></div>' +
+          '<div class="dr-row"><span>LIVRAISON</span><span>OFFERTE</span></div>' +
+          '<div class="dr-row tot"><span>TOTAL</span><span>' + formatDA(sub) + '</span></div>' +
+          '<button type="button" class="btn-solid wipe-btn dr-cta" id="dr-checkout"><span>COMMANDER – ' + formatDA(sub) + '</span></button>';
+
+        var ckBtn = document.getElementById('dr-checkout');
+        if (ckBtn) {
+          ckBtn.addEventListener('click', function () {
+            drawerView = 'checkout';
+            renderDrawer();
+          });
+        }
+      }
+
+      drBody.addEventListener('click', function (e) {
+        var dec = e.target.closest('[data-dec]');
+        if (dec) { setItemQty(dec.getAttribute('data-dec'), dec.getAttribute('data-sz'), -1); return; }
+        var inc = e.target.closest('[data-inc]');
+        if (inc) { setItemQty(inc.getAttribute('data-inc'), inc.getAttribute('data-sz'), 1); return; }
+        var rm = e.target.closest('[data-rm]');
+        if (rm) { removeItem(rm.getAttribute('data-rm'), rm.getAttribute('data-sz')); return; }
+      });
+
+      function openDrawer() {
+        drawerOpen = true;
+        if (drawerView === 'done') drawerView = 'cart';
+        renderDrawer();
+        cartBd.classList.add('open');
+        cartDr.classList.add('open');
+        cartBd.setAttribute('aria-hidden', 'false');
+        cartDr.setAttribute('aria-hidden', 'false');
+        bagBtn.setAttribute('aria-expanded', 'true');
+        setTimeout(function () { drClose.focus(); }, 60);
+      }
+
+      function closeDrawer() {
+        drawerOpen = false;
+        cartBd.classList.remove('open');
+        cartDr.classList.remove('open');
+        cartBd.setAttribute('aria-hidden', 'true');
+        cartDr.setAttribute('aria-hidden', 'true');
+        bagBtn.setAttribute('aria-expanded', 'false');
+        bagBtn.focus();
+      }
+
+      bagBtn.addEventListener('click', openDrawer);
+      drClose.addEventListener('click', closeDrawer);
+      cartBd.addEventListener('click', closeDrawer);
+      window.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && drawerOpen) closeDrawer();
+      });
+
+      // Helper to read selected size in Runway panel
+      function getSelectedRowSize(rowNum, fallback) {
+        var grid = panel.querySelector('.size-grid[data-row="' + rowNum + '"]');
+        if (!grid) return fallback;
+        var active = grid.querySelector('.pill.on');
+        return active ? active.textContent.trim() : fallback;
+      }
+
+      // Add Look button (Runway)
+      var addTimer = null;
+      btnAddLook.addEventListener('click', function () {
+        var d = LOOKS[curLook];
+        var s1 = getSelectedRowSize(1, d.p1.size);
+        var s2 = getSelectedRowSize(2, d.p2.size);
+        addToCart(d.p1.id, s1, 1);
+        addToCart(d.p2.id, s2, 1);
+        showToast('Look ajouté au panier');
+        if (addTimer) clearTimeout(addTimer);
+        pCta.textContent = 'LOOK AJOUTÉ AU PANIER';
+        addTimer = setTimeout(function () {
+          addTimer = null;
+          pCta.textContent = lookCta(LOOKS[curLook]);
+        }, 1000);
+      });
+
+      // Drop 01 card size toggles & quick-add
+      Array.prototype.forEach.call(track.querySelectorAll('.card'), function (card) {
+        var sizes = card.querySelector('.card-sizes');
+        if (sizes) {
+          sizes.addEventListener('click', function (e) {
+            var btn = e.target.closest('.c-sz');
+            if (!btn) return;
+            Array.prototype.forEach.call(sizes.querySelectorAll('.c-sz'), function (p) {
+              p.classList.toggle('on', p === btn);
+            });
+          });
+        }
+        var addBtn = card.querySelector('[data-add]');
+        if (addBtn) {
+          addBtn.addEventListener('click', function () {
+            var pid = addBtn.getAttribute('data-add');
+            var active = card.querySelector('.c-sz.on');
+            var sz = active ? active.textContent.trim() : 'M';
+            addToCart(pid, sz, 1);
+            showToast(CATALOG[pid].name + ' · ' + sz);
+          });
+        }
+      });
+
+      syncBagCount();
+
+      // Poster close chip toggles hotspot
+      pClose.addEventListener('click', function () {
+        var off = poster.classList.toggle('hs-off');
+        pClose.setAttribute('aria-pressed', off ? 'true' : 'false');
+      });
+
+      // Headings scroll parallax
+      function headings() {
+        if (!introUnlocked) return;
+        var sy = window.scrollY;
+        var p = clamp(sy / vh, 0, 1);
+
+        heroH1.style.transform = 'translate3d(0,' + (-0.4 * p * vh).toFixed(2) + 'px,0)';
+        heroL1.style.transform = 'translate3d(' + (-p * 0.14 * cw).toFixed(2) + 'px,0,0)';
+        heroL2.style.transform = 'translate3d(' + (p * 0.14 * cw).toFixed(2) + 'px,0,0)';
+
+        var cr = campSec.getBoundingClientRect();
+        var q = easeOutCubic(clamp((vh - cr.top) / (0.85 * vh), 0, 1));
+        var op = (0.15 + 0.85 * q).toFixed(4);
+        var ox = (1 - q) * 0.18 * cw;
+        campL1.style.transform = 'translate3d(' + (-ox).toFixed(2) + 'px,0,0)';
+        campL1.style.opacity = op;
+        campL2.style.transform = 'translate3d(' + ox.toFixed(2) + 'px,0,0)';
+        campL2.style.opacity = op;
+      }
+
+      // Drop 01 scrub
+      function scrubDrop() {
+        if (isFrame) {
+          var p = trackMax > 0 ? clamp((window.scrollY - dropSec.offsetTop) / trackMax, 0, 1) : 0;
+          track.style.transform = 'translate3d(' + (-p * trackMax).toFixed(2) + 'px,0,0)';
+          progFill.style.transform = 'scaleX(' + (0.375 + 0.625 * p).toFixed(4) + ')';
+        } else {
+          track.style.transform = '';
+          var maxSL = track.scrollWidth - track.clientWidth;
+          var sp = maxSL > 0 ? clamp(track.scrollLeft / maxSL, 0, 1) : 0;
+          progFill.style.transform = 'scaleX(' + (0.375 + 0.625 * sp).toFixed(4) + ')';
+        }
+      }
+
+      track.addEventListener('scroll', function () {
+        if (!isFrame) scrubDrop();
+      }, { passive: true });
+
+      // Main update tick
+      function update() {
+        nav.classList.toggle('sc', window.scrollY > 8);
+        scrubDrop();
+        headings();
+        checkRunwayVisibility();
+      }
+
+      // Layout measurement
+      function layout() {
+        isFrame = mqFrame.matches;
+        cw = root.clientWidth || window.innerWidth;
+        vh = window.innerHeight;
+        root.style.setProperty('--cw', cw + 'px');
+        u = Math.min(cw / 1440, vh / 900);
+
+        if (isFrame) {
+          var fw = dropFrame.clientWidth || (1440 * u);
+          var prevT = track.style.transform;
+          track.style.transform = 'none';
+          trackMax = Math.max(0, Math.round(track.scrollWidth - (fw - 88 * u)));
+          track.style.transform = prevT;
+          dropSec.style.height = (vh + trackMax) + 'px';
+        } else {
+          trackMax = 0;
+          dropSec.style.height = '';
+          track.style.transform = '';
+        }
+
+        if (!stepping) {
+          placeRing(curLook);
+        }
+        update();
+      }
+
+      // Smooth wheel scroll & nav tween
+      var curY = window.scrollY;
+      var targetY = window.scrollY;
+      var wheelRaf = null;
+      var lastTs = 0;
+      var tweenRaf = null;
+
+      function maxScroll() {
+        return Math.max(0, root.scrollHeight - window.innerHeight);
+      }
+
+      function stopTween() {
+        if (tweenRaf !== null) {
+          cancelAnimationFrame(tweenRaf);
+          tweenRaf = null;
+        }
+      }
+
+      function wheelStep(ts) {
+        if (!lastTs) lastTs = ts;
+        var dt = Math.min(0.05, Math.max(0.001, (ts - lastTs) / 1000));
+        lastTs = ts;
+
+        var maxY = maxScroll();
+        targetY = clamp(targetY, 0, maxY);
+        curY += (targetY - curY) * (1 - Math.exp(-6.3 * dt));
+
+        if (Math.abs(targetY - curY) <= 0.4) {
+          curY = targetY;
+          window.scrollTo(0, curY);
+          update();
+          wheelRaf = null;
+          lastTs = 0;
+          return;
+        }
+
+        window.scrollTo(0, curY);
+        update();
+        wheelRaf = requestAnimationFrame(wheelStep);
+      }
+
+      window.addEventListener('wheel', function (e) {
+        if (e.ctrlKey || e.metaKey) return;
+        if (drawerOpen) return;
+        // Let horizontal-dominant wheels pass through (e.g. stacked Drop swipe strip)
+        if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+        // Allow native horizontal scroll inside track when stacked
+        if (!isFrame && e.target.closest && e.target.closest('#track') && Math.abs(e.deltaX) > 0) return;
+
+        e.preventDefault();
+        stopTween();
+
+        var dy = e.deltaY;
+        if (e.deltaMode === 1) dy *= 16;
+        else if (e.deltaMode === 2) dy *= window.innerHeight;
+
+        if (wheelRaf === null) {
+          curY = window.scrollY;
+          targetY = curY;
+        }
+        targetY = clamp(targetY + dy, 0, maxScroll());
+
+        if (wheelRaf === null) {
+          lastTs = 0;
+          wheelRaf = requestAnimationFrame(wheelStep);
+        }
+      }, { passive: false });
+
+      window.addEventListener('scroll', function () {
+        if (wheelRaf === null && tweenRaf === null) {
+          curY = window.scrollY;
+          targetY = curY;
+        }
+        update();
+      }, { passive: true });
+
+      function scrollToSection(idx) {
+        var sec = sections[idx];
+        if (!sec) return;
+        var dest = clamp(sec.offsetTop, 0, maxScroll());
+
+        if (wheelRaf !== null) {
+          cancelAnimationFrame(wheelRaf);
+          wheelRaf = null;
+          lastTs = 0;
+        }
+        stopTween();
+
+        var startY = window.scrollY;
+        var dist = dest - startY;
+        if (Math.abs(dist) < 1) {
+          update();
+          return;
+        }
+        var t0 = performance.now();
+        var dur = 1150;
+
+        function tick(now) {
+          var k = clamp((now - t0) / dur, 0, 1);
+          var ease = -(Math.cos(Math.PI * k) - 1) / 2;
+          var y = startY + dist * ease;
+          window.scrollTo(0, y);
+          curY = targetY = y;
+          update();
+          if (k < 1) {
+            tweenRaf = requestAnimationFrame(tick);
+          } else {
+            tweenRaf = null;
+          }
+        }
+        tweenRaf = requestAnimationFrame(tick);
+      }
+
+      Array.prototype.forEach.call(document.querySelectorAll('[data-go]'), function (el) {
+        el.addEventListener('click', function (e) {
+          e.preventDefault();
+          var idx = Number(el.getAttribute('data-go'));
+          scrollToSection(idx);
+        });
+      });
+
+      // Resize handling
+      var resizeTimer = null;
+      window.addEventListener('resize', function () {
+        if (resizeTimer) clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(layout, 40);
+      });
+      if (mqFrame.addEventListener) {
+        mqFrame.addEventListener('change', layout);
+      }
+
+      // Intro timeline
+      var introFinished = false;
+      var introAnims = [];
+
+      function finishIntro() {
+        if (introFinished) return;
+        introFinished = true;
+        introAnims.forEach(function (a) {
+          try { a.commitStyles(); } catch (e) {}
+          try { a.cancel(); } catch (e) {}
+        });
+        introAnims = [];
+        [heroL1, heroL2, heroSc1, heroSc2, heroDot].forEach(function (el) {
+          el.style.transform = '';
+          el.style.opacity = '';
+        });
+        root.classList.add('done');
+        root.classList.remove('intro');
+        introUnlocked = true;
+        update();
+      }
+
+      function runIntro() {
+        if (introFinished) return;
+        var ovT = document.querySelector('.ov-t');
+        var ovB = document.querySelector('.ov-b');
+
+        var easeOv = 'cubic-bezier(.25,1,.5,1)';
+        var easeSc = 'cubic-bezier(.22,1,.36,1)';
+
+        try {
+          introAnims.push(ovT.animate(
+            [{ transform: 'translateX(0)' }, { transform: 'translateX(-100%)' }],
+            { delay: 425, duration: 380, easing: easeOv, fill: 'forwards' }
+          ));
+          introAnims.push(ovB.animate(
+            [{ transform: 'translateX(0)' }, { transform: 'translateX(100%)' }],
+            { delay: 425, duration: 380, easing: easeOv, fill: 'forwards' }
+          ));
+          introAnims.push(heroSc1.animate(
+            [{ transform: 'scaleY(0)' }, { transform: 'scaleY(1)' }],
+            { delay: 550, duration: 300, easing: easeSc, fill: 'forwards' }
+          ));
+          introAnims.push(heroL1.animate(
+            [{ transform: 'translateY(0.085em)' }, { transform: 'translateY(0)' }],
+            { delay: 550, duration: 550, easing: 'ease-out', fill: 'forwards' }
+          ));
+          introAnims.push(heroSc2.animate(
+            [{ transform: 'scaleY(0)' }, { transform: 'scaleY(1)' }],
+            { delay: 633, duration: 300, easing: easeSc, fill: 'forwards' }
+          ));
+          introAnims.push(heroL2.animate(
+            [{ transform: 'translateY(0.045em)' }, { transform: 'translateY(0)' }],
+            { delay: 633, duration: 467, easing: 'ease-out', fill: 'forwards' }
+          ));
+          introAnims.push(heroDot.animate(
+            [{ opacity: 0, transform: 'scale(0.4)' }, { opacity: 1, transform: 'scale(1)' }],
+            { delay: 783, duration: 50, easing: 'linear', fill: 'forwards' }
+          ));
+
+          Promise.all(introAnims.map(function (a) { return a.finished; }))
+            .catch(function () {})
+            .then(finishIntro);
+          setTimeout(finishIntro, 1800);
+        } catch (err) {
+          finishIntro();
+        }
+      }
+
+      // Initial layout
+      fillLookData(0);
+      layout();
+
+      var heroImg = new Image();
+      heroImg.src = 'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261220_163946_0118aff2-07c8-4a38-999d-25cb84960565.png&w=1400&q=85';
+
+      var started = false;
+      function startOnce() {
+        if (started) return;
+        started = true;
+        runIntro();
+      }
+
+      var fontReady = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+      var imgReady = heroImg.decode ? heroImg.decode().catch(function () {}) : Promise.resolve();
+
+      Promise.all([fontReady, imgReady]).then(startOnce);
+      setTimeout(startOnce, 2200);
+      setTimeout(finishIntro, 4200);
+    })();
+  </script>
+</body>
+</html>

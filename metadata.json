@@ -1,0 +1,6 @@
+{
+  "name": "KERBSIDE — Skate the City",
+  "description": "Four-section streetwear drop landing page for skate label KERBSIDE featuring hero blend typography, animated runway carousel, pinned horizontal drop track, and campaign poster.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
